@@ -114,5 +114,11 @@ feedback**, file **BC2VR-diagnostics.zip**). Review **Report.txt** before attach
 Nothing uploads automatically; game assets, settings, screenshots and memory dumps are
 excluded.
 
+## Credits
+
+Special thanks to our community testers helping shape BC2VR:
+
+- **dressler71** - Lead community playtester: extensive in-headset campaign testing, diagnostics captures, and detailed feedback covering red dot optics, long-range aiming accuracy, and vehicle passenger-seat combat.
+
 This is an unofficial community mod. Framework source and development are in
 [FrostbiteVR](https://github.com/justiceofrip/FrostbiteVR).
