@@ -119,6 +119,9 @@ excluded.
 Special thanks to our community testers helping shape BC2VR:
 
 - **dressler71** - Lead community playtester: extensive in-headset campaign testing, diagnostics captures, and detailed feedback covering red dot optics, long-range aiming accuracy, and vehicle passenger-seat combat.
+- **SnickersDaBunny** - Community playtester: Steam Frame and Quest 3 headset testing, rendering diagnostics, and cutscene/holster feedback.
+- **notagameaddict** - Community playtester: in-headset testing and feedback.
+- **stonivr** - Community playtester: in-headset testing and feedback.
 
 This is an unofficial community mod. Framework source and development are in
 [FrostbiteVR](https://github.com/justiceofrip/FrostbiteVR).
